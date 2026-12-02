@@ -1,6 +1,6 @@
 <div align="center">
 
-# Forge Neo Remi
+# Forge Neo Remi 
 
 **A Forge Neo–based image generation web UI with a React interface, a persistent job queue, and support for current DiT models.**
 
